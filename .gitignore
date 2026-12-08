@@ -1,0 +1,14 @@
+# Configuration locale et secrets
+includes/config.php
+.env
+
+# Dependances
+vendor/
+
+# Journaux et fichiers Windows
+*.log
+
+Thumbs.db
+# Support de cours : ne fait pas partie de l'application
+2-PDO.pdf
+
